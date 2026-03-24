@@ -1,0 +1,85 @@
+{
+  // Binance API key
+  "api_key": "YOUR_API_KEY_HERE",
+
+  // Binance API secret
+  "api_secret": "YOUR_API_SECRET_HERE",
+
+  // true = Binance Futures testnet, false = live trading
+  "testnet": true,
+
+  // SYMBOL LIST:
+  // add the trading pairs the client wants to use here
+  "symbols": ["XMRUSDT", "SOLUSDT", "BTCUSDT", "ETHUSDT", "BNBUSDT"],
+
+  // DISTANCE FROM PRICE IN PERCENT:
+  // 1.0 = 1%, 0.5 = 0.5%, 0.3 = 0.3%
+  "percent": 1.0,
+
+  // ORDER SIZE IN USDT:
+  // example: 10000 = one order sized at 10,000 USDT
+  "volume_usdt": 10000,
+
+  // ORDER PLACEMENT TIME IN UTC:
+  // format HH:MM:SS
+  "open_time": "09:05:02",
+
+  // ORDER CANCELLATION TIME IN UTC:
+  // format HH:MM:SS
+  "close_time": "09:05:10",
+
+  // EXECUTION MODE:
+  // buy_only = only buy orders
+  // sell_only = only sell orders
+  // both = both buy and sell orders
+  "mode": "both",
+
+  // HOW MANY TIMES TO RETRY TEMPORARY API FAILURES
+  "max_retries": 3,
+
+  // BASE DELAY BETWEEN RETRIES
+  "retry_backoff_sec": 0.2,
+
+  // MAXIMUM NUMBER OF PARALLEL API REQUESTS
+  "max_concurrency": 10,
+
+  // false = cancel only orders placed by this run
+  // true = cancel all open algo orders for selected symbols
+  "cancel_all_open_on_close": false,
+
+  // WHICH PRICE BINANCE USES TO CHECK THE TRIGGER:
+  // CONTRACT_PRICE or MARK_PRICE
+  "working_type": "CONTRACT_PRICE",
+
+  // VERIFY AFTER PLACEMENT THAT ORDERS ARE REALLY OPEN ON BINANCE
+  "verify_after_open": true,
+
+  // VERIFY AFTER CANCELLATION THAT ORDERS ARE REALLY CANCELED
+  "verify_after_cancel": true,
+
+  // HOW MANY TIMES TO POLL ORDER STATUS
+  "verify_poll_attempts": 10,
+
+  // DELAY BETWEEN VERIFICATION POLLS
+  "verify_poll_interval_sec": 0.3,
+
+  // HOW MANY TIMES TO RETRY ORDER CANCELLATION
+  "cancel_retry_attempts": 3,
+
+  // FOLDER FOR RUNTIME STATE FILES
+  "state_dir": "state",
+
+  // EXECUTION PROFILE:
+  // safe = more checks
+  // fast = fewer checks, slightly faster
+  "execution_mode": "safe",
+
+  // RETURN NON-ZERO EXIT CODE ON CRITICAL FAILURE
+  "strict_exit_code": true,
+
+  // RECOVER UNFINISHED PREVIOUS RUN
+  "recover_previous_run": true,
+
+  // INFORMATIONAL FIELD
+  "timezone": "UTC"
+}
